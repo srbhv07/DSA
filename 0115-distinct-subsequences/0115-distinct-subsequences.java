@@ -1,42 +1,38 @@
 class Solution {
     public int solve(String s, String t,int i , int j,int dp[][])
     {
-        if(j < 0)
+        for(int k = 0 ; k <=i ; k++)
         {
-            return 1;
+            dp[k][0] = 1;
         }
 
-        if(i < 0)
+        for(int k = 1 ; k <= j ; k++)
         {
-            return 0;
+            dp[0][k] = 0; // overwrites
         }
 
-        if(dp[i][j] != -1)
+        for(int m = 1 ; m<= i ; m++ )
         {
-            return dp[i][j];
+            for(int n = 1 ; n <= j ; n++)
+            {
+                if(s.charAt(m-1) == t.charAt(n-1))
+                {
+                dp[m][n] =  dp[m-1][n-1] + dp[m-1][n];
+                }
+                else
+                {
+                dp[m][n] = dp[m-1][n];
+                }
+            }
         }
 
-
-        if(s.charAt(i) == t.charAt(j))
-        {
-            return dp[i][j] =  solve(s,t,i-1,j-1,dp) + solve(s,t,i-1,j,dp);
-        }
-        else
-        {
-            return dp[i][j] =  solve(s,t,i-1,j,dp);
-        }
+        return dp[i][j];
     }
     public int numDistinct(String s, String t) {
         int i = s.length();
         int j  = t.length();
 
-        int dp[][] = new int [i][j];
-
-        for(int k = 0 ; k < i ; k++)
-        {
-            Arrays.fill(dp[k],-1);
-        }
-
-        return solve(s,t,i-1,j-1,dp);
+        int dp[][] = new int [i+1][j+1];
+        return solve(s,t,i,j,dp);
     }
 }
