@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/srbhv07/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0044-wildcard-matching](https://github.com/srbhv07/DSA/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/srbhv07/DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/srbhv07/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/srbhv07/DSA/tree/master/0115-distinct-subsequences) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/srbhv07/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0044-wildcard-matching](https://github.com/srbhv07/DSA/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/srbhv07/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/srbhv07/DSA/tree/master/0115-distinct-subsequences) |
 | [1092-shortest-common-supersequence](https://github.com/srbhv07/DSA/tree/master/1092-shortest-common-supersequence) |
@@ -85,4 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1092-shortest-common-supersequence](https://github.com/srbhv07/DSA/tree/master/1092-shortest-common-supersequence) |
+## Greedy
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/srbhv07/DSA/tree/master/0044-wildcard-matching) |
+## Recursion
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/srbhv07/DSA/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
