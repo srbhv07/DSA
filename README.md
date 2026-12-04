@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/srbhv07/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/srbhv07/DSA/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/srbhv07/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/srbhv07/DSA/tree/master/0115-distinct-subsequences) |
 | [0322-coin-change](https://github.com/srbhv07/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/srbhv07/DSA/tree/master/0416-partition-equal-subset-sum) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/srbhv07/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0072-edit-distance](https://github.com/srbhv07/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/srbhv07/DSA/tree/master/0115-distinct-subsequences) |
 | [1092-shortest-common-supersequence](https://github.com/srbhv07/DSA/tree/master/1092-shortest-common-supersequence) |
 ## Manacher
