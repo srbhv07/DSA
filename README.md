@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/srbhv07/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0260-single-number-iii](https://github.com/srbhv07/DSA/tree/master/0260-single-number-iii) |
+| [0300-longest-increasing-subsequence](https://github.com/srbhv07/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/srbhv07/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/srbhv07/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/srbhv07/DSA/tree/master/0494-target-sum) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/srbhv07/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0300-longest-increasing-subsequence](https://github.com/srbhv07/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0875-koko-eating-bananas](https://github.com/srbhv07/DSA/tree/master/0875-koko-eating-bananas) |
 ## Math
 |  |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/srbhv07/DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/srbhv07/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/srbhv07/DSA/tree/master/0115-distinct-subsequences) |
+| [0300-longest-increasing-subsequence](https://github.com/srbhv07/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/srbhv07/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/srbhv07/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/srbhv07/DSA/tree/master/0494-target-sum) |
@@ -95,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/srbhv07/DSA/tree/master/0044-wildcard-matching) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/srbhv07/DSA/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
