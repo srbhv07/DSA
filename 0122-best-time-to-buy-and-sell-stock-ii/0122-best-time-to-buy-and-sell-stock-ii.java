@@ -4,48 +4,43 @@ class Solution {
         int profit = 0;
         int take = 0;
         int nottake = 0;
+        int n = prices.length;
 
-
-        if(idx == prices.length)
+        dp[n][0] = dp[n][1] = 0;
+ 
+        for(idx  = n-1 ; idx >= 0 ; idx --)
         {
-            return 0;
-        }
+            for( buy = 1 ; buy >= 0 ; buy --)
+            {
+            if(buy == 1)
+            {
+            take = -prices[idx]  + dp[idx+1][0];
 
-        if(dp[idx][buy] != -1)
-        {
-            return dp[idx][buy];
-        }
+            nottake = dp[idx +1][1];
+            }
+            else
+            {
+            take = prices[idx] + dp[idx +1][ 1];
 
-        if(buy == 1)
-        {
-            take = -prices[idx]  + solve(prices,idx +1 , 0,dp);
-
-            nottake = solve(prices,idx +1 , 1,dp);
-        }
-        else
-        {
-            take = prices[idx] + solve(prices,idx +1 , 1,dp);
-
-            nottake = solve(prices,idx +1 , 0,dp);
+            nottake = dp[idx +1] [0];
 
 
-        }
+            }
 
-        profit =  Math.max(take,nottake);
+            profit =  Math.max(take,nottake);
 
-        dp[idx][buy] = profit;
+            dp[idx][buy] = profit;
 
-        return dp[idx][buy];
+            
         
+            }
+        }  
+
+        return dp[0][1];     
     }
     public int maxProfit(int[] prices) {
         int n = prices.length;
-        int dp[][] = new int[n][2];
-
-        for(int i = 0 ; i < n ; i++)
-        {
-            Arrays.fill(dp[i],-1);
-        }
+        int dp[][] = new int[n+1][2];
         return solve(prices,0,1,dp);
     }
 }
