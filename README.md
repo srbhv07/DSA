@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/srbhv07/DSA/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/srbhv07/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/srbhv07/DSA/tree/master/0115-distinct-subsequences) |
+| [1021-remove-outermost-parentheses](https://github.com/srbhv07/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1092-shortest-common-supersequence](https://github.com/srbhv07/DSA/tree/master/1092-shortest-common-supersequence) |
 ## Manacher
 |  |
@@ -109,4 +110,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/srbhv07/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/srbhv07/DSA/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/srbhv07/DSA/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
