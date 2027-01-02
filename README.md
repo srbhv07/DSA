@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/srbhv07/DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/srbhv07/DSA/tree/master/0070-climbing-stairs) |
+| [1922-count-good-numbers](https://github.com/srbhv07/DSA/tree/master/1922-count-good-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/srbhv07/DSA/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/srbhv07/DSA/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/srbhv07/DSA/tree/master/1922-count-good-numbers) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
