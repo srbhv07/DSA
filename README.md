@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/srbhv07/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0078-subsets](https://github.com/srbhv07/DSA/tree/master/0078-subsets) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/srbhv07/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/srbhv07/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/srbhv07/DSA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/srbhv07/DSA/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/srbhv07/DSA/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/srbhv07/DSA/tree/master/0494-target-sum) |
 ## Divide and Conquer
 |  |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/srbhv07/DSA/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/srbhv07/DSA/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/srbhv07/DSA/tree/master/0260-single-number-iii) |
 ## Two Pointers
